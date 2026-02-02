@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-core
+langchain-community
+langchain-openai
+faiss-cpu
+sentence-transformers
+pypdf
+tqdm
+python-dotenv
+numpy
+pandas

@@ -1,0 +1,15 @@
+data/
+vector_store/
+vectorstore/
+faiss_index/
+chroma/
+*.faiss
+*.db
+*.sqlite
+*.pkl
+*.pt
+*.bin
+*.jsonl
+
+__pycache__/
+*.pyc
